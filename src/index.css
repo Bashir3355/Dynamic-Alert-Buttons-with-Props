@@ -1,0 +1,47 @@
+/* Style the full page */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+}
+
+/* Style the app container */
+.app {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Style the main heading */
+h1 {
+  margin-bottom: 10px;
+}
+
+/* Style the paragraph */
+p {
+  margin-bottom: 25px;
+  color: #444;
+}
+
+/* Style the toolbar container */
+.toolbar {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Style each alert button */
+.alert-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Add a hover effect */
+.alert-btn:hover {
+  opacity: 0.9;
+}
